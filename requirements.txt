@@ -11,5 +11,6 @@ scikit-learn==1.9.1
 scikit-uplift==0.5.1
 scipy==1.17.1
 setuptools==84.2.1
+shap==0.51.0
 statsmodels==0.15.0
 wheel==0.48.0
