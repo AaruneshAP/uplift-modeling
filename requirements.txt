@@ -1,3 +1,6 @@
+causalml==0.18.0
+econml==0.17.1
+lightgbm==4.7.0
 matplotlib==3.11.2
 numpy==2.4.6
 pandas==3.1.2
