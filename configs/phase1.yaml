@@ -1,0 +1,6 @@
+seed: 42
+dataset_name: hillstrom
+alpha: 0.05
+smd_threshold: 0.1
+raw_data_path: data/raw/hillstrom.csv
+reports_dir: reports/phase1

@@ -1,0 +1,12 @@
+matplotlib==3.11.2
+numpy==2.4.6
+pandas==3.1.2
+pytest==9.2.0
+pyyaml==6.0.4
+ruff==0.17.6
+scikit-learn==1.9.1
+scikit-uplift==0.5.1
+scipy==1.17.1
+setuptools==84.2.1
+statsmodels==0.15.0
+wheel==0.48.0
