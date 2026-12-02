@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import ast
+import json
+import re
 import sys
 from pathlib import Path
 
@@ -18,6 +20,7 @@ if str(APP_DIR) not in sys.path:
     sys.path.insert(0, str(APP_DIR))
 
 from profit_calc import profit_per_1000  # noqa: E402
+from streamlit_app import plain_usd, usd  # noqa: E402
 
 
 def _build_profit_inputs_from_frame(
@@ -105,3 +108,96 @@ def test_app_has_no_uplift_or_training_library_imports() -> None:
             elif isinstance(node, ast.ImportFrom) and node.module:
                 imported.add(node.module.split(".")[0])
         assert forbidden.isdisjoint(imported), f"Forbidden imports in {py_file}: {imported}"
+
+
+def _collect_markdown_and_label_texts(at: AppTest) -> list[str]:
+    """Collect markdown-rendered text, metric labels/deltas/help, and widget labels."""
+    texts: list[str] = []
+    for attr in ("markdown", "info", "warning", "success", "error", "caption"):
+        for elem in getattr(at, attr):
+            if elem.value:
+                texts.append(str(elem.value))
+    for metric in at.metric:
+        if metric.label:
+            texts.append(str(metric.label))
+        if metric.delta:
+            texts.append(str(metric.delta))
+        help_text = getattr(metric.proto, "help", "")
+        if help_text:
+            texts.append(str(help_text))
+    for attr in ("slider", "selectbox", "multiselect", "radio", "checkbox"):
+        for widget in getattr(at, attr):
+            if widget.label:
+                texts.append(str(widget.label))
+    return texts
+
+
+def test_rendered_text_has_no_unescaped_dollar_signs() -> None:
+    """Every markdown, callout, metric label/delta/help, and widget label escapes $ as \\$."""
+    pattern = re.compile(r"(?<!\\)\$")
+    at = AppTest.from_file(str(APP_DIR / "streamlit_app.py"))
+    at.run(timeout=30)
+    assert not at.exception
+
+    for state_name in ("default", "response_model_96"):
+        if state_name == "response_model_96":
+            at.selectbox("profit_model_select").select("Response model")
+            at.slider("fraction_slider").set_value(96)
+            at.run(timeout=30)
+            assert not at.exception
+
+        texts = _collect_markdown_and_label_texts(at)
+        assert texts, f"Expected non-empty rendered texts in state {state_name}"
+        for text in texts:
+            assert not pattern.search(text), f"Unescaped '$' in ({state_name}): {text!r}"
+
+        # Confirm metric badges have color=off (2) and arrow=off (2 / NONE),
+        # and no metric delta contains '$' or a backslash.
+        for metric in at.metric:
+            assert metric.proto.color == 2, f"Unexpected delta color on {metric.label}"
+            assert metric.proto.direction == 2, f"Unexpected delta arrow on {metric.label}"
+            if metric.delta:
+                assert "$" not in metric.delta and "\\" not in metric.delta, metric.delta
+
+
+def test_overview_formatting_and_metric_deltas_match_headline() -> None:
+    """Verify negative sign placement, Spend ATE delta, and Response model bullet."""
+    assert usd(-4.7) == r"-\$4.7"
+    assert usd(403.4) == r"\$403.4"
+    assert plain_usd(-5.0) == "-$5.0"
+
+    headline = json.loads((APP_DIR / "assets" / "headline.json").read_text(encoding="utf-8"))
+    rm = headline["base_case"]["response_model"]
+
+    at = AppTest.from_file(str(APP_DIR / "streamlit_app.py"))
+    at.run(timeout=30)
+    assert not at.exception
+
+    overview_info = str(at.info[0].value)
+    assert r"[-\$4.7, \$403.4]" in overview_info
+    assert r"\$-" not in overview_info
+    assert r"\$-" not in str(at.warning[0].value)
+
+    expected_rm_ci = f"[{usd(rm['ci_low'])}, {usd(rm['ci_high'])}]"
+    expected_rm_diff = (
+        f"**{rm['diff_vs_target_all']:+.1f}** "
+        f"([{rm['diff_vs_target_all_ci_low']:+.1f}, "
+        f"{rm['diff_vs_target_all_ci_high']:+.1f}]) vs. target-all"
+    )
+    assert expected_rm_ci in overview_info
+    assert expected_rm_diff in overview_info
+
+    for metric in at.metric:
+        if metric.delta:
+            assert "$" not in metric.delta and "\\" not in metric.delta, metric.delta
+
+    spend_metric = next(m for m in at.metric if "Test Spend ATE" in m.label)
+    assert spend_metric.label == r"Test Spend ATE (\$)"
+    assert spend_metric.delta == "95% CI [0.0907, 0.9068]"
+
+    # Confirm negative profit metric values place '-' before '$' with no backslash.
+    at.slider("cost_slider").set_value(0.60).run(timeout=30)
+    assert not at.exception
+    target_all_metric = next(m for m in at.metric if m.label == "Target-All (100%) / 1,000")
+    assert target_all_metric.value.startswith("-$")
+    assert "\\" not in target_all_metric.value

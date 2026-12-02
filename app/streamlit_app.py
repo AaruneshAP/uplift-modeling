@@ -36,6 +36,23 @@ def load_assets() -> tuple[pd.DataFrame, pd.DataFrame, dict]:
     return qini_df, profit_df, headline
 
 
+def md_escape(text: str) -> str:
+    """Escape literal dollar signs so Streamlit Markdown does not parse them as LaTeX."""
+    return text.replace(r"\$", "$").replace("$", r"\$")
+
+
+def usd(amount: float, digits: int = 1, signed: bool = False) -> str:
+    """Format a dollar amount with an escaped ``\\$`` prefix for Streamlit Markdown."""
+    sign = "-" if amount < 0 else ("+" if signed else "")
+    return rf"{sign}\${abs(amount):.{digits}f}"
+
+
+def plain_usd(amount: float, digits: int = 1) -> str:
+    """Format a plain-text dollar metric value with sign before ``$`` and no backslash."""
+    sign = "-" if amount < 0 else ""
+    return f"{sign}${abs(amount):.{digits}f}"
+
+
 def _fmt_ci(val: float, lo: float, hi: float, digits: int = 1, prefix: str = "") -> str:
     return f"{prefix}{val:.{digits}f} [{prefix}{lo:.{digits}f}, {prefix}{hi:.{digits}f}]"
 
@@ -56,21 +73,29 @@ def render_overview(headline: dict) -> None:
     rm = bc["response_model"]
 
     st.info(
-        f"**Honest headline (test set n = {headline['test_n']:,}; ASSUMPTION: margin = "
-        f"{assump['margin']}, cost = ${assump['cost_per_contact']:.2f}/contact):**\n\n"
-        f"- **Target-all** delivers **${ta['test_profit_per_1000']:.1f}** per 1,000 customers "
-        f"(95% CI **[${ta['ci_low']:.1f}, ${ta['ci_high']:.1f}]**).\n"
-        f"- **Selective targeting models do not reliably improve on emailing everyone:** "
-        f"the headline **S-learner** (train-chosen k* = {sl['k_star_pct']}%) gets "
-        f"**${sl['test_profit_per_1000']:.1f}** ([${sl['ci_low']:.1f}, ${sl['ci_high']:.1f}]), "
-        f"a paired difference of **{sl['diff_vs_target_all']:+.1f}** "
-        f"([{sl['diff_vs_target_all_ci_low']:+.1f}, {sl['diff_vs_target_all_ci_high']:+.1f}]) "
-        f"vs. target-all (CI includes 0); **Response model** (k* = {rm['k_star_pct']}%) gets "
-        f"**${rm['test_profit_per_1000']:.1f}**.\n"
-        "- **Conversion ranking is not distinguishable from random** on the test set (every "
-        "model's conversion AUUC 95% CI spans 0).\n"
-        "- **Visit ranking is better than random** (AUUC 95% CI excludes 0 for five of six "
-        "models), though uplift learners do not reliably beat the treated-only response model."
+        md_escape(
+            f"**Honest headline (test set n = {headline['test_n']:,}; ASSUMPTION: margin = "
+            f"{assump['margin']}, cost = {usd(assump['cost_per_contact'], 2)}/contact):**\n\n"
+            f"- **Target-all** delivers **{usd(ta['test_profit_per_1000'])}** per 1,000 "
+            f"customers (95% CI **[{usd(ta['ci_low'])}, {usd(ta['ci_high'])}]**).\n"
+            "- **Selective targeting models do not reliably improve on emailing everyone:** "
+            f"the headline **S-learner** (train-chosen k* = {sl['k_star_pct']}%) gets "
+            f"**{usd(sl['test_profit_per_1000'])}** "
+            f"([{usd(sl['ci_low'])}, {usd(sl['ci_high'])}]), "
+            f"a paired difference of **{sl['diff_vs_target_all']:+.1f}** "
+            f"([{sl['diff_vs_target_all_ci_low']:+.1f}, "
+            f"{sl['diff_vs_target_all_ci_high']:+.1f}]) "
+            f"vs. target-all (CI includes 0); **Response model** (k* = {rm['k_star_pct']}%) gets "
+            f"**{usd(rm['test_profit_per_1000'])}** "
+            f"([{usd(rm['ci_low'])}, {usd(rm['ci_high'])}]), "
+            f"a paired difference of **{rm['diff_vs_target_all']:+.1f}** "
+            f"([{rm['diff_vs_target_all_ci_low']:+.1f}, "
+            f"{rm['diff_vs_target_all_ci_high']:+.1f}]) vs. target-all.\n"
+            "- **Conversion ranking is not distinguishable from random** on the test set (every "
+            "model's conversion AUUC 95% CI spans 0).\n"
+            "- **Visit ranking is better than random** (AUUC 95% CI excludes 0 for five of six "
+            "models), though uplift learners do not reliably beat the treated-only response model."
+        )
     )
 
     c1, c2, c3 = st.columns(3)
@@ -81,16 +106,22 @@ def render_overview(headline: dict) -> None:
         "Test Conversion ATE",
         f"{conv['ate']:.5f}",
         f"95% CI [{conv['ci_low']:.5f}, {conv['ci_high']:.5f}]",
+        delta_color="off",
+        delta_arrow="off",
     )
     c2.metric(
         "Test Visit ATE",
         f"{visit['ate']:.5f}",
         f"95% CI [{visit['ci_low']:.5f}, {visit['ci_high']:.5f}]",
+        delta_color="off",
+        delta_arrow="off",
     )
     c3.metric(
-        "Test Spend ATE ($)",
-        f"${spend['ate']:.4f}",
-        f"95% CI [${spend['ci_low']:.4f}, ${spend['ci_high']:.4f}]",
+        md_escape("Test Spend ATE ($)"),
+        plain_usd(spend["ate"], 4),
+        f"95% CI [{spend['ci_low']:.4f}, {spend['ci_high']:.4f}]",
+        delta_color="off",
+        delta_arrow="off",
     )
 
     st.markdown("#### Split-Seed Stability (Phase 5: Seeds 0..9 ATE Ranges)")
@@ -153,7 +184,7 @@ def render_qini_tab(qini_df: pd.DataFrame, headline: dict) -> None:
         )
         rand_chart = (
             alt.Chart(plot_df[plot_df["model"] == "Random targeting"])
-            .mark_line(strokeDash=[6, 4], color="#222222", strokeWidth=1.8)
+            .mark_line(strokeDash=[6, 4], color="#888888", strokeWidth=1.8)
             .encode(
                 x="q:Q",
                 y="qini:Q",
@@ -165,7 +196,7 @@ def render_qini_tab(qini_df: pd.DataFrame, headline: dict) -> None:
         st.warning("Select at least one model to plot Qini curves alongside random targeting.")
 
     st.caption(
-        "Dashed black line shows random targeting `q * Qini(1)`. Higher curve above random "
+        "Dashed grey line shows random targeting `q * Qini(1)`. Higher curve above random "
         "indicates better incremental outcome concentration; conversion curves hug random closely."
     )
 
@@ -192,15 +223,17 @@ def render_profit_tab(profit_df: pd.DataFrame, headline: dict) -> None:
     assump = headline["assumptions"]
 
     st.warning(
-        "**Uncertainty warning:** All values below are **point estimates** from one historical "
-        "test split (`n = 19,200`) over heavy-tailed `spend`, with wide bootstrap confidence "
-        "intervals. Under the Phase 4 base-case ASSUMPTION values "
-        f"(margin = {assump['margin']}, cost = ${assump['cost_per_contact']:.2f}/contact): "
-        f"Target-all = **${ta['test_profit_per_1000']:.1f}** per 1,000 "
-        f"(95% CI **[${ta['ci_low']:.1f}, ${ta['ci_high']:.1f}]**), and S-learner at k* = "
-        f"{sl['k_star_pct']}% = **${sl['test_profit_per_1000']:.1f}** "
-        f"(95% CI **[${sl['ci_low']:.1f}, ${sl['ci_high']:.1f}]**, difference vs. target-all "
-        f"not distinguishable from zero)."
+        md_escape(
+            "**Uncertainty warning:** All values below are **point estimates** from one historical "
+            "test split (`n = 19,200`) over heavy-tailed `spend`, with wide bootstrap confidence "
+            "intervals. Under the Phase 4 base-case ASSUMPTION values "
+            f"(margin = {assump['margin']}, cost = {usd(assump['cost_per_contact'], 2)}/contact): "
+            f"Target-all = **{usd(ta['test_profit_per_1000'])}** per 1,000 "
+            f"(95% CI **[{usd(ta['ci_low'])}, {usd(ta['ci_high'])}]**), and S-learner at k* = "
+            f"{sl['k_star_pct']}% = **{usd(sl['test_profit_per_1000'])}** "
+            f"(95% CI **[{usd(sl['ci_low'])}, {usd(sl['ci_high'])}]**, difference vs. target-all "
+            "not distinguishable from zero)."
+        )
     )
 
     col_a, col_b = st.columns(2)
@@ -214,7 +247,7 @@ def render_profit_tab(profit_df: pd.DataFrame, headline: dict) -> None:
             key="margin_slider",
         )
         cost = st.slider(
-            "Cost per contact in $ (ASSUMPTION: dollars per email)",
+            md_escape("Cost per contact in $ (ASSUMPTION: dollars per email)"),
             min_value=0.0,
             max_value=0.60,
             value=0.05,
@@ -247,15 +280,35 @@ def render_profit_tab(profit_df: pd.DataFrame, headline: dict) -> None:
     m1, m2, m3, m4 = st.columns(4)
     m1.metric(
         f"Chosen ({k_pct}%) Profit / 1,000",
-        f"${chosen_profit:.1f}" if pd.notna(chosen_profit) else "NaN",
+        plain_usd(chosen_profit) if pd.notna(chosen_profit) else "NaN",
         "ASSUMPTION margin & cost",
+        delta_color="off",
+        delta_arrow="off",
     )
-    m2.metric("Target-All (100%) / 1,000", f"${target_all_profit:.1f}", "ASSUMPTION margin & cost")
-    m3.metric("No Contact (0%) / 1,000", "$0.0", "Reference")
+    m2.metric(
+        "Target-All (100%) / 1,000",
+        plain_usd(target_all_profit),
+        "ASSUMPTION margin & cost",
+        delta_color="off",
+        delta_arrow="off",
+    )
+    m3.metric(
+        "No Contact (0%) / 1,000",
+        "$0.0",
+        "Reference",
+        delta_color="off",
+        delta_arrow="off",
+    )
     m4.metric(
-        "Break-Even Cost (ASSUMPTION margin x Spend ATE)",
-        f"${breakeven_cost:.4f}",
+        "Break-even cost per contact",
+        plain_usd(breakeven_cost, 4),
         "Below cost" if cost > breakeven_cost else "Profitable vs 0 on avg",
+        delta_color="off",
+        delta_arrow="off",
+        help=md_escape(
+            f"Break-even cost = ASSUMPTION margin ({margin:.2f}) x test spend ATE "
+            f"({usd(spend_ate, 4)}) = {usd(breakeven_cost, 4)} per contact."
+        ),
     )
 
     markers_df = pd.DataFrame(
@@ -273,7 +326,7 @@ def render_profit_tab(profit_df: pd.DataFrame, headline: dict) -> None:
             x=alt.X("k_pct:Q", title="Fraction of test customers targeted (%)"),
             y=alt.Y(
                 "profit_per_1000:Q",
-                title="Incremental profit per 1,000 customers ($; ASSUMPTION margin & cost)",
+                title="Profit per 1,000 customers ($, assumed margin and cost)",
             ),
             tooltip=[
                 alt.Tooltip("k_pct:Q", title="Targeted %"),
@@ -303,10 +356,12 @@ def render_profit_tab(profit_df: pd.DataFrame, headline: dict) -> None:
     )
 
     st.caption(
-        f"Formula: 1,000 x [margin (ASSUMPTION = {margin:.2f}) x (mean treated spend - mean "
-        f"control spend) - cost (ASSUMPTION = ${cost:.2f})] x n_targeted / n_test. "
-        f"Break-even cost = ASSUMPTION margin ({margin:.2f}) x test spend ATE (${spend_ate:.4f}) "
-        f"= ${breakeven_cost:.4f} per contact."
+        md_escape(
+            f"Formula: 1,000 x [margin (ASSUMPTION = {margin:.2f}) x (mean treated spend - mean "
+            f"control spend) - cost (ASSUMPTION = {usd(cost, 2)})] x n_targeted / n_test. "
+            f"Break-even cost = ASSUMPTION margin ({margin:.2f}) x test spend ATE "
+            f"({usd(spend_ate, 4)}) = {usd(breakeven_cost, 4)} per contact."
+        )
     )
 
 
