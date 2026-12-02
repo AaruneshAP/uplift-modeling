@@ -9,9 +9,8 @@ import numpy as np
 import pandas as pd
 import pytest
 from fastapi.testclient import TestClient
-from pydantic import ValidationError
 
-from uplift.api import ScoreRequest, app
+from uplift.api import app
 from uplift.baselines import build_features
 from uplift.features import build_feature_matrix
 from uplift.learners import s_learner
@@ -147,25 +146,24 @@ def test_score_returns_422_for_recency_out_of_range(
 def test_score_returns_422_for_negative_and_non_finite_history(
     synthetic_api_setup: tuple[pd.DataFrame, pd.DataFrame],
 ) -> None:
-    """POST /score rejects history=-1 with 422; schema rejects Infinity/NaN.
-
-    Note: sending raw ``"history": Infinity`` / ``"history": NaN`` via TestClient
-    triggers Pydantic's ``finite_number`` RequestValidationError, whose default
-    FastAPI JSONResponse error serializer calls ``json.dumps(..., allow_nan=False)``
-    on ``{"input": inf}`` and raises ValueError before returning 422. HTTP 422
-    is therefore verified with ``history=-1``, while ``allow_inf_nan=False`` is
-    verified directly on ``ScoreRequest.model_validate_json``.
-    """
+    """POST /score rejects negative, Infinity, and NaN history with sanitized 422."""
     _, test = synthetic_api_setup
     base = _row_to_payload(test.iloc[0])
     with TestClient(app) as client:
         assert client.post("/score", json={**base, "history": -1}).status_code == 422
 
-    del base["history"]
-    prefix = json.dumps(base)[:-1]
-    for literal in ("Infinity", "NaN"):
-        with pytest.raises(ValidationError):
-            ScoreRequest.model_validate_json(f'{prefix}, "history": {literal}}}')
+        del base["history"]
+        prefix = json.dumps(base)[:-1]
+        headers = {"Content-Type": "application/json"}
+        for literal in ("Infinity", "NaN"):
+            raw_body = f'{prefix}, "history": {literal}}}'
+            resp = client.post("/score", content=raw_body, headers=headers)
+            assert resp.status_code == 422
+            assert "Infinity" not in resp.text
+            payload = resp.json()
+            assert "detail" in payload and len(payload["detail"]) >= 1
+            for err in payload["detail"]:
+                assert set(err.keys()) == {"loc", "msg", "type"}
 
 
 def test_api_vs_offline_s_learner_20_row_parity(

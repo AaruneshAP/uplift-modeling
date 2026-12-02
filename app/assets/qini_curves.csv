@@ -1,0 +1,1213 @@
+target,model,q,qini
+conversion,Response model,0.0,0.0
+conversion,Response model,0.01,0.0
+conversion,Response model,0.02,5.0
+conversion,Response model,0.03,6.0
+conversion,Response model,0.04,9.0
+conversion,Response model,0.05,11.09090909090909
+conversion,Response model,0.06,9.206106870229007
+conversion,Response model,0.07,12.118942731277533
+conversion,Response model,0.08,16.035019455252918
+conversion,Response model,0.09,14.180102915951974
+conversion,Response model,0.1,15.05607476635514
+conversion,Response model,0.11,13.067988668555241
+conversion,Response model,0.12,12.483375959079282
+conversion,Response model,0.13,16.225268176400476
+conversion,Response model,0.14,11.475770925110133
+conversion,Response model,0.15,11.22360248447205
+conversion,Response model,0.16,12.244422890397672
+conversion,Response model,0.17,8.980251346499102
+conversion,Response model,0.18,10.341176470588238
+conversion,Response model,0.19,12.498810467882635
+conversion,Response model,0.2,11.56108597285068
+conversion,Response model,0.21,12.35357917570499
+conversion,Response model,0.22,11.994428969359333
+conversion,Response model,0.23,12.148936170212764
+conversion,Response model,0.24,14.30368487928844
+conversion,Response model,0.25,13.254278728606359
+conversion,Response model,0.26,13.062573789846518
+conversion,Response model,0.27,12.320679886685554
+conversion,Response model,0.28,14.40916530278232
+conversion,Response model,0.29,15.49132035770647
+conversion,Response model,0.3,19.2542113323124
+conversion,Response model,0.31,15.430404738400789
+conversion,Response model,0.32,18.483516483516482
+conversion,Response model,0.33,19.18799441600744
+conversion,Response model,0.34,21.0
+conversion,Response model,0.35,22.97183098591549
+conversion,Response model,0.36,25.003421727972622
+conversion,Response model,0.37,24.90075062552127
+conversion,Response model,0.38,25.078979343863907
+conversion,Response model,0.39,26.10769230769231
+conversion,Response model,0.4,25.05202312138728
+conversion,Response model,0.41,27.09624060150376
+conversion,Response model,0.42,28.0704845814978
+conversion,Response model,0.43,28.98851399856425
+conversion,Response model,0.44,29.769257826239887
+conversion,Response model,0.45,28.75154852030282
+conversion,Response model,0.46,28.62306136210384
+conversion,Response model,0.47,28.8568608094768
+conversion,Response model,0.48,27.53477838887092
+conversion,Response model,0.49,27.551330798479086
+conversion,Response model,0.5,26.44776119402985
+conversion,Response model,0.51,27.357033872444312
+conversion,Response model,0.52,28.644391408114558
+conversion,Response model,0.53,26.463772367263132
+conversion,Response model,0.54,27.61483184823225
+conversion,Response model,0.55,27.34220209453722
+conversion,Response model,0.56,27.26711185308848
+conversion,Response model,0.57,28.07888249794577
+conversion,Response model,0.58,28.818623481781373
+conversion,Response model,0.59,29.8472148541114
+conversion,Response model,0.6,25.9202501954652
+conversion,Response model,0.61,26.104401228249742
+conversion,Response model,0.62,24.263951734539972
+conversion,Response model,0.63,25.18197573656846
+conversion,Response model,0.64,23.35118033584814
+conversion,Response model,0.65,24.026676279740443
+conversion,Response model,0.66,25.9474182851729
+conversion,Response model,0.67,27.0
+conversion,Response model,0.68,24.89512419503221
+conversion,Response model,0.69,27.66341131047014
+conversion,Response model,0.7,27.719400313269176
+conversion,Response model,0.71,26.69020300088262
+conversion,Response model,0.72,26.745541539799916
+conversion,Response model,0.73,24.587628865979383
+conversion,Response model,0.74,18.24315141218942
+conversion,Response model,0.75,18.22548197820619
+conversion,Response model,0.76,19.153320918684045
+conversion,Response model,0.77,22.19150673744386
+conversion,Response model,0.78,25.228692323191623
+conversion,Response model,0.79,26.528384279475986
+conversion,Response model,0.8,26.682850430696945
+conversion,Response model,0.81,26.55583510741242
+conversion,Response model,0.82,27.327843738031405
+conversion,Response model,0.83,25.294985808893102
+conversion,Response model,0.84,27.58805970149254
+conversion,Response model,0.85,25.81446714522363
+conversion,Response model,0.86,25.895272727272726
+conversion,Response model,0.87,26.922371967654982
+conversion,Response model,0.88,26.74386339381003
+conversion,Response model,0.89,26.974714661984194
+conversion,Response model,0.9,27.924960917144347
+conversion,Response model,0.91,30.75232198142416
+conversion,Response model,0.92,30.902107409925236
+conversion,Response model,0.93,32.02418948429363
+conversion,Response model,0.94,32.83225162256613
+conversion,Response model,0.95,33.830561501728965
+conversion,Response model,0.96,33.88027366020525
+conversion,Response model,0.97,35.76282671829624
+conversion,Response model,0.98,36.736463823670334
+conversion,Response model,0.99,37.90524320909667
+conversion,Response model,1.0,38.81226533166459
+conversion,S-learner,0.0,0.0
+conversion,S-learner,0.01,0.0
+conversion,S-learner,0.02,-2.189189189189189
+conversion,S-learner,0.03,-3.0372093023255813
+conversion,S-learner,0.04,1.7714285714285714
+conversion,S-learner,0.05,5.428571428571429
+conversion,S-learner,0.06,5.183673469387755
+conversion,S-learner,0.07,3.2954048140043763
+conversion,S-learner,0.08,2.9294117647058826
+conversion,S-learner,0.09,4.746478873239436
+conversion,S-learner,0.1,2.580286168521461
+conversion,S-learner,0.11,3.724137931034484
+conversion,S-learner,0.12,4.779237844940866
+conversion,S-learner,0.13,4.097005988023952
+conversion,S-learner,0.14,2.5789473684210513
+conversion,S-learner,0.15,3.626407369498466
+conversion,S-learner,0.16,4.313649564375602
+conversion,S-learner,0.17,0.8838709677419345
+conversion,S-learner,0.18,0.7248908296943206
+conversion,S-learner,0.19,1.4034229828850862
+conversion,S-learner,0.2,3.105222135619641
+conversion,S-learner,0.21,5.200000000000003
+conversion,S-learner,0.22,5.639103013314646
+conversion,S-learner,0.23,6.918612408272182
+conversion,S-learner,0.24,8.752405388069278
+conversion,S-learner,0.25,4.5572755417956685
+conversion,S-learner,0.26,3.0756302521008436
+conversion,S-learner,0.27,3.9635205558772455
+conversion,S-learner,0.28,7.14031180400891
+conversion,S-learner,0.29,9.932038834951456
+conversion,S-learner,0.3,8.758494511238887
+conversion,S-learner,0.31,8.63203243791181
+conversion,S-learner,0.32,10.611001964636543
+conversion,S-learner,0.33,10.506437768240339
+conversion,S-learner,0.34,12.262888992104038
+conversion,S-learner,0.35,12.18970189701897
+conversion,S-learner,0.36,12.99735799207398
+conversion,S-learner,0.37,17.29351535836178
+conversion,S-learner,0.38,18.672862453531607
+conversion,S-learner,0.39,19.506252521177892
+conversion,S-learner,0.4,19.604084838963082
+conversion,S-learner,0.41,18.68427095292767
+conversion,S-learner,0.42,19.860231084606788
+conversion,S-learner,0.43,17.772594752186592
+conversion,S-learner,0.44,17.722024233784744
+conversion,S-learner,0.45,16.7177700348432
+conversion,S-learner,0.46,15.713701431492836
+conversion,S-learner,0.47,17.747915971990665
+conversion,S-learner,0.48,19.587831207065747
+conversion,S-learner,0.49,19.693760000000005
+conversion,S-learner,0.5,17.71786833855799
+conversion,S-learner,0.51,15.599384615384615
+conversion,S-learner,0.52,18.635294117647064
+conversion,S-learner,0.53,19.55924170616114
+conversion,S-learner,0.54,18.860909881193862
+conversion,S-learner,0.55,17.97186700767263
+conversion,S-learner,0.56,19.275459098497493
+conversion,S-learner,0.57,19.108433734939766
+conversion,S-learner,0.58,19.31901181525241
+conversion,S-learner,0.59,19.41772151898735
+conversion,S-learner,0.6,21.538461538461533
+conversion,S-learner,0.61,20.54573248407644
+conversion,S-learner,0.62,22.43513174404015
+conversion,S-learner,0.63,24.35294117647058
+conversion,S-learner,0.64,26.297955209347606
+conversion,S-learner,0.65,29.317757009345797
+conversion,S-learner,0.66,30.144680851063825
+conversion,S-learner,0.67,29.268667131891135
+conversion,S-learner,0.68,30.288725939505042
+conversion,S-learner,0.69,31.355450236966817
+conversion,S-learner,0.7,30.551632245169884
+conversion,S-learner,0.71,34.40254330190747
+conversion,S-learner,0.72,34.60595597755719
+conversion,S-learner,0.73,35.80195495112622
+conversion,S-learner,0.74,35.490014715156605
+conversion,S-learner,0.75,33.52011613438407
+conversion,S-learner,0.76,31.550644567219152
+conversion,S-learner,0.77,32.35504754197855
+conversion,S-learner,0.78,32.09367493995195
+conversion,S-learner,0.79,31.837789661319064
+conversion,S-learner,0.8,34.77103718199609
+conversion,S-learner,0.81,37.59233449477351
+conversion,S-learner,0.82,36.72498090145149
+conversion,S-learner,0.83,36.77367031308941
+conversion,S-learner,0.84,37.11150343802268
+conversion,S-learner,0.85,32.97683397683397
+conversion,S-learner,0.86,32.835728579225034
+conversion,S-learner,0.87,32.884055365809814
+conversion,S-learner,0.88,32.67853328586685
+conversion,S-learner,0.89,33.61384046487058
+conversion,S-learner,0.9,33.59561128526646
+conversion,S-learner,0.91,36.466206896551725
+conversion,S-learner,0.92,37.22860071758072
+conversion,S-learner,0.93,39.10522754187107
+conversion,S-learner,0.94,42.07132094424912
+conversion,S-learner,0.95,40.19589675711448
+conversion,S-learner,0.96,40.27098674521355
+conversion,S-learner,0.97,45.43222258168878
+conversion,S-learner,0.98,43.62494004796163
+conversion,S-learner,0.99,44.62873872448172
+conversion,S-learner,1.0,38.81226533166459
+conversion,T-learner,0.0,0.0
+conversion,T-learner,0.01,-1.7826086956521738
+conversion,T-learner,0.02,0.23741007194244612
+conversion,T-learner,0.03,0.32512315270935943
+conversion,T-learner,0.04,3.035019455252918
+conversion,T-learner,0.05,3.9433962264150937
+conversion,T-learner,0.06,2.26854219948849
+conversion,T-learner,0.07,3.4545454545454533
+conversion,T-learner,0.08,3.545454545454545
+conversion,T-learner,0.09,3.9686956521739134
+conversion,T-learner,0.1,5.829652996845427
+conversion,T-learner,0.11,5.948717948717949
+conversion,T-learner,0.12,2.3084832904884323
+conversion,T-learner,0.13,3.161290322580644
+conversion,T-learner,0.14,5.060133630289535
+conversion,T-learner,0.15,6.915360501567395
+conversion,T-learner,0.16,7.078870496592014
+conversion,T-learner,0.17,8.975160993560259
+conversion,T-learner,0.18,5.062391681109183
+conversion,T-learner,0.19,3.8613861386138595
+conversion,T-learner,0.2,2.858934169278996
+conversion,T-learner,0.21,2.6039009752438105
+conversion,T-learner,0.22,2.4133716750539165
+conversion,T-learner,0.23,4.472527472527474
+conversion,T-learner,0.24,8.526627218934912
+conversion,T-learner,0.25,10.419721871049305
+conversion,T-learner,0.26,10.804583835946929
+conversion,T-learner,0.27,9.768158047646722
+conversion,T-learner,0.28,10.680134680134678
+conversion,T-learner,0.29,7.693015701136986
+conversion,T-learner,0.3,8.57052962768747
+conversion,T-learner,0.31,11.390839694656492
+conversion,T-learner,0.32,13.690873405299314
+conversion,T-learner,0.33,13.638743455497384
+conversion,T-learner,0.34,15.3276102088167
+conversion,T-learner,0.35,14.154471544715449
+conversion,T-learner,0.36,10.901408450704224
+conversion,T-learner,0.37,11.591573516766978
+conversion,T-learner,0.38,13.728792310906812
+conversion,T-learner,0.39,12.881397238017875
+conversion,T-learner,0.4,14.746925823086073
+conversion,T-learner,0.41,14.809744779582367
+conversion,T-learner,0.42,13.083866115080859
+conversion,T-learner,0.43,16.22992299229923
+conversion,T-learner,0.44,20.308270676691727
+conversion,T-learner,0.45,18.605510987094526
+conversion,T-learner,0.46,18.4647983595352
+conversion,T-learner,0.47,19.476254180602005
+conversion,T-learner,0.48,20.31496062992126
+conversion,T-learner,0.49,21.187962664950113
+conversion,T-learner,0.5,19.262759924385634
+conversion,T-learner,0.51,20.83425414364641
+conversion,T-learner,0.52,22.195202398800603
+conversion,T-learner,0.53,21.917674830333432
+conversion,T-learner,0.54,21.757180156657967
+conversion,T-learner,0.55,22.65526090675791
+conversion,T-learner,0.56,20.46127946127946
+conversion,T-learner,0.57,21.55053704213715
+conversion,T-learner,0.58,21.662611516626114
+conversion,T-learner,0.59,23.540180947312393
+conversion,T-learner,0.6,22.715591538260654
+conversion,T-learner,0.61,23.694758478931135
+conversion,T-learner,0.62,22.793939393939397
+conversion,T-learner,0.63,22.924050632911403
+conversion,T-learner,0.64,22.948705422569617
+conversion,T-learner,0.65,24.05045651129265
+conversion,T-learner,0.66,26.12414282336249
+conversion,T-learner,0.67,24.301395348837204
+conversion,T-learner,0.68,26.049609554432706
+conversion,T-learner,0.69,28.048890900860115
+conversion,T-learner,0.7,29.144449398127506
+conversion,T-learner,0.71,29.189806678383135
+conversion,T-learner,0.72,31.163813651137602
+conversion,T-learner,0.73,28.881079922862654
+conversion,T-learner,0.74,31.953105196451205
+conversion,T-learner,0.75,32.69041153123041
+conversion,T-learner,0.76,34.3873501446879
+conversion,T-learner,0.77,33.37943696450428
+conversion,T-learner,0.78,31.565741857659845
+conversion,T-learner,0.79,31.35573672698351
+conversion,T-learner,0.8,29.638589618021555
+conversion,T-learner,0.81,31.451850416585927
+conversion,T-learner,0.82,31.5421686746988
+conversion,T-learner,0.83,31.536935575288112
+conversion,T-learner,0.84,33.34885025238361
+conversion,T-learner,0.85,33.04444444444445
+conversion,T-learner,0.86,33.293021556448664
+conversion,T-learner,0.87,34.534967555875994
+conversion,T-learner,0.88,35.47102870386878
+conversion,T-learner,0.89,35.59105318774216
+conversion,T-learner,0.9,35.70819558030277
+conversion,T-learner,0.91,36.55547898001379
+conversion,T-learner,0.92,38.604429301533216
+conversion,T-learner,0.93,40.43401957475531
+conversion,T-learner,0.94,39.249749247743225
+conversion,T-learner,0.95,42.169811320754704
+conversion,T-learner,0.96,43.27098674521355
+conversion,T-learner,0.97,43.3883495145631
+conversion,T-learner,0.98,42.55854126679462
+conversion,T-learner,0.99,39.544015199493344
+conversion,T-learner,1.0,38.81226533166459
+conversion,X-learner,0.0,0.0
+conversion,X-learner,0.01,0.5064935064935066
+conversion,X-learner,0.02,2.4054054054054053
+conversion,X-learner,0.03,2.295774647887324
+conversion,X-learner,0.04,5.286219081272085
+conversion,X-learner,0.05,4.55425219941349
+conversion,X-learner,0.06,7.36
+conversion,X-learner,0.07,7.438709677419355
+conversion,X-learner,0.08,7.512333965844402
+conversion,X-learner,0.09,5.567567567567568
+conversion,X-learner,0.1,7.697885196374623
+conversion,X-learner,0.11,8.727272727272727
+conversion,X-learner,0.12,7.851197982345525
+conversion,X-learner,0.13,11.969872537659327
+conversion,X-learner,0.14,14.070739549839228
+conversion,X-learner,0.15,15.192771084337348
+conversion,X-learner,0.16,14.817142857142859
+conversion,X-learner,0.17,12.230136986301371
+conversion,X-learner,0.18,8.325581395348838
+conversion,X-learner,0.19,4.8148746968472125
+conversion,X-learner,0.2,7.665639445300464
+conversion,X-learner,0.21,7.3545051698670605
+conversion,X-learner,0.22,8.57263157894737
+conversion,X-learner,0.23,7.241379310344826
+conversion,X-learner,0.24,8.264248704663217
+conversion,X-learner,0.25,9.90419536631184
+conversion,X-learner,0.26,7.837251356238696
+conversion,X-learner,0.27,4.368421052631575
+conversion,X-learner,0.28,6.527559055118111
+conversion,X-learner,0.29,9.247135842880525
+conversion,X-learner,0.3,12.368421052631575
+conversion,X-learner,0.31,10.552284263959393
+conversion,X-learner,0.32,12.410054213898476
+conversion,X-learner,0.33,11.27333652465294
+conversion,X-learner,0.34,9.3276102088167
+conversion,X-learner,0.35,10.534831460674155
+conversion,X-learner,0.36,11.5478374836173
+conversion,X-learner,0.37,8.48979591836735
+conversion,X-learner,0.38,7.580818520049611
+conversion,X-learner,0.39,7.465106897942718
+conversion,X-learner,0.4,8.38582677165354
+conversion,X-learner,0.41,10.219399538106238
+conversion,X-learner,0.42,13.119638826185096
+conversion,X-learner,0.43,16.024282560706403
+conversion,X-learner,0.44,16.329512893982802
+conversion,X-learner,0.45,15.519035976248688
+conversion,X-learner,0.46,16.64073694984647
+conversion,X-learner,0.47,16.566844919786092
+conversion,X-learner,0.48,18.788511749347258
+conversion,X-learner,0.49,19.740882917466408
+conversion,X-learner,0.5,19.56738925541942
+conversion,X-learner,0.51,20.374807039209628
+conversion,X-learner,0.52,22.36220472440945
+conversion,X-learner,0.53,23.712426035502958
+conversion,X-learner,0.54,25.646904969485618
+conversion,X-learner,0.55,24.712656784492587
+conversion,X-learner,0.56,22.58536585365853
+conversion,X-learner,0.57,22.640792733278282
+conversion,X-learner,0.58,22.732504728451772
+conversion,X-learner,0.59,23.59297685554668
+conversion,X-learner,0.6,22.5130890052356
+conversion,X-learner,0.61,22.49703837239249
+conversion,X-learner,0.62,20.317766497461932
+conversion,X-learner,0.63,20.54547719910292
+conversion,X-learner,0.64,21.81213307240705
+conversion,X-learner,0.65,24.606082548877623
+conversion,X-learner,0.66,26.817836812144208
+conversion,X-learner,0.67,28.089468779123955
+conversion,X-learner,0.68,29.329745820929702
+conversion,X-learner,0.69,29.38971583220568
+conversion,X-learner,0.7,30.384170742552243
+conversion,X-learner,0.71,31.378781236299865
+conversion,X-learner,0.72,33.332179930795846
+conversion,X-learner,0.73,31.169230769230765
+conversion,X-learner,0.74,31.271004421983577
+conversion,X-learner,0.75,32.020620704020004
+conversion,X-learner,0.76,30.874022231370944
+conversion,X-learner,0.77,30.646915088576662
+conversion,X-learner,0.78,32.71313780634793
+conversion,X-learner,0.79,32.771060455896915
+conversion,X-learner,0.8,30.804539229113672
+conversion,X-learner,0.81,32.699419729206966
+conversion,X-learner,0.82,35.7243553008596
+conversion,X-learner,0.83,37.93727632322471
+conversion,X-learner,0.84,38.0
+conversion,X-learner,0.85,38.897884084636615
+conversion,X-learner,0.86,39.020163487738415
+conversion,X-learner,0.87,38.83597122302157
+conversion,X-learner,0.88,39.593727726300784
+conversion,X-learner,0.89,37.504936530324386
+conversion,X-learner,0.9,35.53990937608923
+conversion,X-learner,0.91,33.24248704663212
+conversion,X-learner,0.92,34.49411764705883
+conversion,X-learner,0.93,33.49915682967959
+conversion,X-learner,0.94,33.56278139069535
+conversion,X-learner,0.95,32.79097348048097
+conversion,X-learner,0.96,31.741725093755093
+conversion,X-learner,0.97,32.6745237326445
+conversion,X-learner,0.98,36.631713554987215
+conversion,X-learner,0.99,38.68111357165455
+conversion,X-learner,1.0,38.81226533166459
+conversion,DR-learner,0.0,0.0
+conversion,DR-learner,0.01,1.0
+conversion,DR-learner,0.02,-0.18918918918918903
+conversion,DR-learner,0.03,0.732057416267943
+conversion,DR-learner,0.04,0.6823104693140793
+conversion,DR-learner,0.05,-0.2941176470588234
+conversion,DR-learner,0.06,-0.15233415233415215
+conversion,DR-learner,0.07,1.5793991416309012
+conversion,DR-learner,0.08,7.173745173745173
+conversion,DR-learner,0.09,8.06228373702422
+conversion,DR-learner,0.1,10.249614791987675
+conversion,DR-learner,0.11,13.409470752089137
+conversion,DR-learner,0.12,10.449423815620996
+conversion,DR-learner,0.13,9.25029797377831
+conversion,DR-learner,0.14,12.590809628008753
+conversion,DR-learner,0.15,14.642201834862387
+conversion,DR-learner,0.16,12.694072657743789
+conversion,DR-learner,0.17,15.741239892183287
+conversion,DR-learner,0.18,16.59079283887468
+conversion,DR-learner,0.19,17.402112103980503
+conversion,DR-learner,0.2,17.281177381874517
+conversion,DR-learner,0.21,17.23946784922395
+conversion,DR-learner,0.22,18.203389830508474
+conversion,DR-learner,0.23,20.90190735694823
+conversion,DR-learner,0.24,20.764089121887288
+conversion,DR-learner,0.25,18.926737633061993
+conversion,DR-learner,0.26,16.924142083082483
+conversion,DR-learner,0.27,18.207373271889402
+conversion,DR-learner,0.28,21.32409972299169
+conversion,DR-learner,0.29,20.384820951362908
+conversion,DR-learner,0.3,19.29052304505438
+conversion,DR-learner,0.31,20.306613226452903
+conversion,DR-learner,0.32,23.024890190336748
+conversion,DR-learner,0.33,21.127538970240906
+conversion,DR-learner,0.34,20.26075022872827
+conversion,DR-learner,0.35,21.177570093457945
+conversion,DR-learner,0.36,21.19723183391003
+conversion,DR-learner,0.37,22.144060657118786
+conversion,DR-learner,0.38,25.11694706606484
+conversion,DR-learner,0.39,23.095999999999997
+conversion,DR-learner,0.4,23.975381008206327
+conversion,DR-learner,0.41,23.87972508591065
+conversion,DR-learner,0.42,24.073578595317727
+conversion,DR-learner,0.43,25.238957277335267
+conversion,DR-learner,0.44,28.41919548341567
+conversion,DR-learner,0.45,29.432562952742323
+conversion,DR-learner,0.46,30.731609002351362
+conversion,DR-learner,0.47,32.78055190538765
+conversion,DR-learner,0.48,31.733333333333334
+conversion,DR-learner,0.49,31.76158940397351
+conversion,DR-learner,0.5,29.646639826571693
+conversion,DR-learner,0.51,30.525547445255476
+conversion,DR-learner,0.52,29.868725868725868
+conversion,DR-learner,0.53,28.819136522753794
+conversion,DR-learner,0.54,30.53793103448276
+conversion,DR-learner,0.55,31.528216704288937
+conversion,DR-learner,0.56,31.604651162790702
+conversion,DR-learner,0.57,32.65724381625442
+conversion,DR-learner,0.58,32.58395721925134
+conversion,DR-learner,0.59,32.65546218487395
+conversion,DR-learner,0.6,31.793708096957197
+conversion,DR-learner,0.61,32.74010152284264
+conversion,DR-learner,0.62,30.92123629112662
+conversion,DR-learner,0.63,32.64090573467881
+conversion,DR-learner,0.64,35.40816326530612
+conversion,DR-learner,0.65,35.46186947167105
+conversion,DR-learner,0.66,35.474576271186436
+conversion,DR-learner,0.67,36.40937572522627
+conversion,DR-learner,0.68,36.498857925993605
+conversion,DR-learner,0.69,36.41640378548896
+conversion,DR-learner,0.7,39.30960854092527
+conversion,DR-learner,0.71,37.158172231985944
+conversion,DR-learner,0.72,38.863073244946754
+conversion,DR-learner,0.73,38.72949763847144
+conversion,DR-learner,0.74,36.78349206349207
+conversion,DR-learner,0.75,38.0
+conversion,DR-learner,0.76,39.9012142416135
+conversion,DR-learner,0.77,41.82435454360642
+conversion,DR-learner,0.78,43.8266104756171
+conversion,DR-learner,0.79,41.69648879190636
+conversion,DR-learner,0.8,42.54688112985484
+conversion,DR-learner,0.81,44.613746369796715
+conversion,DR-learner,0.82,43.5245933014354
+conversion,DR-learner,0.83,43.448249763481556
+conversion,DR-learner,0.84,44.53596114328414
+conversion,DR-learner,0.85,44.48753462603878
+conversion,DR-learner,0.86,47.656096227446696
+conversion,DR-learner,0.87,45.692058346839545
+conversion,DR-learner,0.88,43.65811965811966
+conversion,DR-learner,0.89,41.675233233585644
+conversion,DR-learner,0.9,41.758914593842405
+conversion,DR-learner,0.91,41.739848589125955
+conversion,DR-learner,0.92,39.692543411644536
+conversion,DR-learner,0.93,40.84810765349033
+conversion,DR-learner,0.94,37.64
+conversion,DR-learner,0.95,36.97729889784503
+conversion,DR-learner,0.96,38.79755501222493
+conversion,DR-learner,0.97,39.7327307940607
+conversion,DR-learner,0.98,39.75227599425013
+conversion,DR-learner,0.99,40.795163584637265
+conversion,DR-learner,1.0,38.81226533166459
+conversion,Uplift forest,0.0,0.0
+conversion,Uplift forest,0.01,-2.096774193548387
+conversion,Uplift forest,0.02,0.9763779527559056
+conversion,Uplift forest,0.03,1.9684210526315788
+conversion,Uplift forest,0.04,3.9402390438247012
+conversion,Uplift forest,0.05,5.865814696485623
+conversion,Uplift forest,0.06,6.670329670329671
+conversion,Uplift forest,0.07,8.61520190023753
+conversion,Uplift forest,0.08,5.662650602409638
+conversion,Uplift forest,0.09,7.7010676156583635
+conversion,Uplift forest,0.1,7.713375796178344
+conversion,Uplift forest,0.11,3.758967001434719
+conversion,Uplift forest,0.12,4.61904761904762
+conversion,Uplift forest,0.13,5.43911439114391
+conversion,Uplift forest,0.14,7.139884393063586
+conversion,Uplift forest,0.15,7.3372465314834585
+conversion,Uplift forest,0.16,4.309072781655033
+conversion,Uplift forest,0.17,4.444859813084111
+conversion,Uplift forest,0.18,5.711033274956218
+conversion,Uplift forest,0.19,7.081214109926169
+conversion,Uplift forest,0.2,5.971853010164189
+conversion,Uplift forest,0.21,4.941877794336811
+conversion,Uplift forest,0.22,5.664756446991401
+conversion,Uplift forest,0.23,7.840381991814461
+conversion,Uplift forest,0.24,3.911937377690805
+conversion,Uplift forest,0.25,3.943679599499376
+conversion,Uplift forest,0.26,6.972940469031869
+conversion,Uplift forest,0.27,8.776744186046514
+conversion,Uplift forest,0.28,8.75771172181716
+conversion,Uplift forest,0.29,9.79220779220779
+conversion,Uplift forest,0.3,10.974986972381451
+conversion,Uplift forest,0.31,11.204819277108435
+conversion,Uplift forest,0.32,11.262390670553934
+conversion,Uplift forest,0.33,14.355597365945435
+conversion,Uplift forest,0.34,14.418604651162795
+conversion,Uplift forest,0.35,14.47941567065073
+conversion,Uplift forest,0.36,16.539122957867583
+conversion,Uplift forest,0.37,17.4062893081761
+conversion,Uplift forest,0.38,15.489396411092983
+conversion,Uplift forest,0.39,18.57142857142857
+conversion,Uplift forest,0.4,16.43987587276959
+conversion,Uplift forest,0.41,16.500189035916826
+conversion,Uplift forest,0.42,15.0
+conversion,Uplift forest,0.43,16.0
+conversion,Uplift forest,0.44,16.976554174067495
+conversion,Uplift forest,0.45,17.160027710426043
+conversion,Uplift forest,0.46,18.093622795115337
+conversion,Uplift forest,0.47,16.071736964463632
+conversion,Uplift forest,0.48,18.0
+conversion,Uplift forest,0.49,19.09171974522293
+conversion,Uplift forest,0.5,20.13474734872115
+conversion,Uplift forest,0.51,23.066115702479337
+conversion,Uplift forest,0.52,24.0
+conversion,Uplift forest,0.53,23.936264384774276
+conversion,Uplift forest,0.54,23.686137750653884
+conversion,Uplift forest,0.55,26.505720823798626
+conversion,Uplift forest,0.56,26.409448818897637
+conversion,Uplift forest,0.57,26.742574257425744
+conversion,Uplift forest,0.58,26.662337662337663
+conversion,Uplift forest,0.59,23.732199787460146
+conversion,Uplift forest,0.6,22.72727272727272
+conversion,Uplift forest,0.61,24.66443815890974
+conversion,Uplift forest,0.62,27.559270516717326
+conversion,Uplift forest,0.63,28.60986547085202
+conversion,Uplift forest,0.64,28.956033219345386
+conversion,Uplift forest,0.65,28.311931001437472
+conversion,Uplift forest,0.66,29.350943396226413
+conversion,Uplift forest,0.67,28.490023201856147
+conversion,Uplift forest,0.68,29.35164835164835
+conversion,Uplift forest,0.69,27.535135135135135
+conversion,Uplift forest,0.7,28.571238348868178
+conversion,Uplift forest,0.71,28.580306345733035
+conversion,Uplift forest,0.72,30.59417475728155
+conversion,Uplift forest,0.73,30.434782608695656
+conversion,Uplift forest,0.74,32.364822217546816
+conversion,Uplift forest,0.75,32.21205821205821
+conversion,Uplift forest,0.76,30.150893040443435
+conversion,Uplift forest,0.77,31.29745042492918
+conversion,Uplift forest,0.78,29.43096568236234
+conversion,Uplift forest,0.79,31.552538370720185
+conversion,Uplift forest,0.8,34.46207701283548
+conversion,Uplift forest,0.81,37.24942263279446
+conversion,Uplift forest,0.82,39.491654021244315
+conversion,Uplift forest,0.83,38.35410020641771
+conversion,Uplift forest,0.84,37.338278931750736
+conversion,Uplift forest,0.85,36.17180616740089
+conversion,Uplift forest,0.86,37.04249909189974
+conversion,Uplift forest,0.87,38.02100915783804
+conversion,Uplift forest,0.88,37.979222163026094
+conversion,Uplift forest,0.89,35.805345524881304
+conversion,Uplift forest,0.9,35.73695198329854
+conversion,Uplift forest,0.91,36.91134020618557
+conversion,Uplift forest,0.92,34.75293517100562
+conversion,Uplift forest,0.93,33.62803234501348
+conversion,Uplift forest,0.94,34.44726301735646
+conversion,Uplift forest,0.95,31.620052770448552
+conversion,Uplift forest,0.96,32.34074558534991
+conversion,Uplift forest,0.97,32.30074457753318
+conversion,Uplift forest,0.98,35.631713554987215
+conversion,Uplift forest,0.99,40.544015199493344
+conversion,Uplift forest,1.0,38.81226533166459
+visit,Response model,0.0,0.0
+visit,Response model,0.01,11.611940298507463
+visit,Response model,0.02,24.666666666666664
+visit,Response model,0.03,27.632653061224488
+visit,Response model,0.04,44.62295081967213
+visit,Response model,0.05,55.147157190635454
+visit,Response model,0.06,74.2967032967033
+visit,Response model,0.07,93.70232558139534
+visit,Response model,0.08,103.42622950819674
+visit,Response model,0.09,126.42857142857142
+visit,Response model,0.1,146.76923076923075
+visit,Response model,0.11,152.56140350877195
+visit,Response model,0.12,160.58378378378376
+visit,Response model,0.13,157.4516129032258
+visit,Response model,0.14,175.1926605504587
+visit,Response model,0.15,184.65955176093917
+visit,Response model,0.16,192.64048338368582
+visit,Response model,0.17,193.85310734463275
+visit,Response model,0.18,210.0461811722913
+visit,Response model,0.19,214.49036043587597
+visit,Response model,0.2,229.77865612648225
+visit,Response model,0.21,253.64749813293503
+visit,Response model,0.22,258.59715302491105
+visit,Response model,0.23,270.3830369357045
+visit,Response model,0.24,282.2352941176471
+visit,Response model,0.25,283.15037593984965
+visit,Response model,0.26,294.53818400481055
+visit,Response model,0.27,299.61739130434785
+visit,Response model,0.28,304.4418604651163
+visit,Response model,0.29,330.5016077170418
+visit,Response model,0.3,336.23267838676315
+visit,Response model,0.31,344.89123867069486
+visit,Response model,0.32,357.56568104701887
+visit,Response model,0.33,375.03797468354435
+visit,Response model,0.34,390.4696208314299
+visit,Response model,0.35,409.1333333333333
+visit,Response model,0.36,419.8805711813068
+visit,Response model,0.37,422.4490311710193
+visit,Response model,0.38,431.81101068200496
+visit,Response model,0.39,447.80224179343475
+visit,Response model,0.4,458.9824561403509
+visit,Response model,0.41,474.56621004566205
+visit,Response model,0.42,481.7784386617101
+visit,Response model,0.43,480.66280752532555
+visit,Response model,0.44,496.2984126984127
+visit,Response model,0.45,518.4960303762513
+visit,Response model,0.46,529.4417426545086
+visit,Response model,0.47,531.0477453580902
+visit,Response model,0.48,538.0252182347236
+visit,Response model,0.49,541.9822616407982
+visit,Response model,0.5,554.5465838509316
+visit,Response model,0.51,550.5822168087698
+visit,Response model,0.52,559.0215827338129
+visit,Response model,0.53,570.7530936947554
+visit,Response model,0.54,566.7824581650317
+visit,Response model,0.55,578.2665910380034
+visit,Response model,0.56,582.0066815144767
+visit,Response model,0.57,583.5049180327869
+visit,Response model,0.58,587.8998657718121
+visit,Response model,0.59,593.3955085865258
+visit,Response model,0.6,599.8764659890539
+visit,Response model,0.61,605.2496155817529
+visit,Response model,0.62,604.6173276079819
+visit,Response model,0.63,610.5134328358209
+visit,Response model,0.64,616.0234833659492
+visit,Response model,0.65,621.4306393244874
+visit,Response model,0.66,616.0284629981024
+visit,Response model,0.67,621.3113604488078
+visit,Response model,0.68,629.6036866359448
+visit,Response model,0.69,634.3640490240582
+visit,Response model,0.7,638.9144516417243
+visit,Response model,0.71,658.7938008353485
+visit,Response model,0.72,658.7884240190765
+visit,Response model,0.73,673.0626737967914
+visit,Response model,0.74,680.3521215959468
+visit,Response model,0.75,685.757544224766
+visit,Response model,0.76,687.4574009443645
+visit,Response model,0.77,691.6367495451789
+visit,Response model,0.78,698.1798561151079
+visit,Response model,0.79,696.3944664031621
+visit,Response model,0.8,705.0382588327152
+visit,Response model,0.81,715.312234658433
+visit,Response model,0.82,728.0661974510176
+visit,Response model,0.83,736.3387916431395
+visit,Response model,0.84,750.3256419799034
+visit,Response model,0.85,759.9808400884303
+visit,Response model,0.86,769.6734582499546
+visit,Response model,0.87,773.0129449838189
+visit,Response model,0.88,782.7175654030966
+visit,Response model,0.89,785.7521126760564
+visit,Response model,0.9,784.4320041790004
+visit,Response model,0.91,795.4845875667297
+visit,Response model,0.92,789.0790950841979
+visit,Response model,0.93,790.7088096839273
+visit,Response model,0.94,798.3584968407051
+visit,Response model,0.95,803.0
+visit,Response model,0.96,807.1956947162428
+visit,Response model,0.97,814.8021286889211
+visit,Response model,0.98,817.8722523096528
+visit,Response model,0.99,822.5470745939126
+visit,Response model,1.0,823.540675844806
+visit,S-learner,0.0,0.0
+visit,S-learner,0.01,18.323076923076925
+visit,S-learner,0.02,40.94915254237288
+visit,S-learner,0.03,47.07486631016043
+visit,S-learner,0.04,62.56923076923077
+visit,S-learner,0.05,76.22641509433961
+visit,S-learner,0.06,84.21465968586386
+visit,S-learner,0.07,105.0
+visit,S-learner,0.08,130.03106796116504
+visit,S-learner,0.09,143.7945205479452
+visit,S-learner,0.1,160.07858243451466
+visit,S-learner,0.11,155.54008438818565
+visit,S-learner,0.12,167.23166023166021
+visit,S-learner,0.13,181.1050119331742
+visit,S-learner,0.14,205.65478841870825
+visit,S-learner,0.15,214.30705394190872
+visit,S-learner,0.16,224.5072463768116
+visit,S-learner,0.17,228.60583941605842
+visit,S-learner,0.18,248.94300518134716
+visit,S-learner,0.19,257.6216216216216
+visit,S-learner,0.2,268.65054602184085
+visit,S-learner,0.21,271.37565347274085
+visit,S-learner,0.22,284.6780383795309
+visit,S-learner,0.23,302.4253578732106
+visit,S-learner,0.24,312.0
+visit,S-learner,0.25,319.4974874371859
+visit,S-learner,0.26,332.0680313064419
+visit,S-learner,0.27,340.38470451911934
+visit,S-learner,0.28,350.3095370886782
+visit,S-learner,0.29,364.4683954619125
+visit,S-learner,0.3,364.9916098584164
+visit,S-learner,0.31,370.0731953558809
+visit,S-learner,0.32,380.84958353748164
+visit,S-learner,0.33,377.8351543942993
+visit,S-learner,0.34,398.6466512702078
+visit,S-learner,0.35,408.75471698113205
+visit,S-learner,0.36,420.40314136125653
+visit,S-learner,0.37,433.9672479795832
+visit,S-learner,0.38,441.7188019966722
+visit,S-learner,0.39,452.3952168625861
+visit,S-learner,0.4,475.2278281434765
+visit,S-learner,0.41,473.7164869029276
+visit,S-learner,0.42,475.3493975903615
+visit,S-learner,0.43,476.448784082535
+visit,S-learner,0.44,480.0446043165467
+visit,S-learner,0.45,481.8809272918862
+visit,S-learner,0.46,497.69484536082473
+visit,S-learner,0.47,508.9032907991941
+visit,S-learner,0.48,500.14736842105265
+visit,S-learner,0.49,513.7531461761859
+visit,S-learner,0.5,515.0088495575221
+visit,S-learner,0.51,521.6105263157895
+visit,S-learner,0.52,527.1081409477522
+visit,S-learner,0.53,525.8982748364069
+visit,S-learner,0.54,537.6916764361079
+visit,S-learner,0.55,546.3910034602076
+visit,S-learner,0.56,549.1531938948558
+visit,S-learner,0.57,548.0927262631872
+visit,S-learner,0.58,544.601466992665
+visit,S-learner,0.59,559.2465972778222
+visit,S-learner,0.6,556.5160441872699
+visit,S-learner,0.61,563.5696594427245
+visit,S-learner,0.62,577.5437484149124
+visit,S-learner,0.63,578.3326688263145
+visit,S-learner,0.64,587.3517292126563
+visit,S-learner,0.65,586.699204627621
+visit,S-learner,0.66,599.3224199288258
+visit,S-learner,0.67,597.7208323591303
+visit,S-learner,0.68,612.2231937413715
+visit,S-learner,0.69,613.6466575716235
+visit,S-learner,0.7,624.3368373965556
+visit,S-learner,0.71,618.6137566137567
+visit,S-learner,0.72,625.3228962818005
+visit,S-learner,0.73,630.545415503543
+visit,S-learner,0.74,643.0966921119593
+visit,S-learner,0.75,649.1129707112972
+visit,S-learner,0.76,654.6689398636081
+visit,S-learner,0.77,665.4472608340146
+visit,S-learner,0.78,668.157618567104
+visit,S-learner,0.79,668.1410639569635
+visit,S-learner,0.8,668.0375762345071
+visit,S-learner,0.81,675.7075252133436
+visit,S-learner,0.82,681.7807537784581
+visit,S-learner,0.83,678.5144421370587
+visit,S-learner,0.84,672.8800149281583
+visit,S-learner,0.85,676.1769911504425
+visit,S-learner,0.86,689.0760810071154
+visit,S-learner,0.87,708.7922077922078
+visit,S-learner,0.88,713.3882352941177
+visit,S-learner,0.89,723.1915492957746
+visit,S-learner,0.9,738.8043856595893
+visit,S-learner,0.91,754.624181880813
+visit,S-learner,0.92,759.9938754678462
+visit,S-learner,0.93,780.8096839273705
+visit,S-learner,0.94,781.007992007992
+visit,S-learner,0.95,789.8110781404548
+visit,S-learner,0.96,792.8975028562102
+visit,S-learner,0.97,810.4170708050437
+visit,S-learner,0.98,818.0768122899663
+visit,S-learner,0.99,821.2251068545195
+visit,S-learner,1.0,823.540675844806
+visit,T-learner,0.0,0.0
+visit,T-learner,0.01,15.599999999999998
+visit,T-learner,0.02,44.28571428571429
+visit,T-learner,0.03,56.56435643564356
+visit,T-learner,0.04,70.38461538461539
+visit,T-learner,0.05,90.03647416413374
+visit,T-learner,0.06,102.93846153846154
+visit,T-learner,0.07,119.15483870967742
+visit,T-learner,0.08,130.31178707224333
+visit,T-learner,0.09,150.36363636363637
+visit,T-learner,0.1,156.27853881278537
+visit,T-learner,0.11,147.2087912087912
+visit,T-learner,0.12,158.12359550561797
+visit,T-learner,0.13,159.15087719298245
+visit,T-learner,0.14,171.23600439077939
+visit,T-learner,0.15,176.84037075180228
+visit,T-learner,0.16,186.4034917555771
+visit,T-learner,0.17,198.39237057220708
+visit,T-learner,0.18,199.11340206185565
+visit,T-learner,0.19,206.7199017199017
+visit,T-learner,0.2,220.3644859813084
+visit,T-learner,0.21,225.39762611275967
+visit,T-learner,0.22,231.40424028268552
+visit,T-learner,0.23,251.3577235772358
+visit,T-learner,0.24,264.00584795321635
+visit,T-learner,0.25,270.6502835538752
+visit,T-learner,0.26,284.6518607442977
+visit,T-learner,0.27,296.05574912891984
+visit,T-learner,0.28,310.80134680134677
+visit,T-learner,0.29,323.0
+visit,T-learner,0.3,323.037558685446
+visit,T-learner,0.31,330.3219143576826
+visit,T-learner,0.32,338.3191800878477
+visit,T-learner,0.33,344.31945101751063
+visit,T-learner,0.34,338.60935350756534
+visit,T-learner,0.35,345.71198568872984
+visit,T-learner,0.36,358.43902439024384
+visit,T-learner,0.37,365.74968233799234
+visit,T-learner,0.38,372.0403458213257
+visit,T-learner,0.39,379.0505415162455
+visit,T-learner,0.4,383.86572438162545
+visit,T-learner,0.41,396.9608445297505
+visit,T-learner,0.42,416.79895561357705
+visit,T-learner,0.43,426.59284932506387
+visit,T-learner,0.44,437.76244665718343
+visit,T-learner,0.45,449.91779396462016
+visit,T-learner,0.46,463.88355464759957
+visit,T-learner,0.47,475.5045105245573
+visit,T-learner,0.48,483.80530973451323
+visit,T-learner,0.49,490.9964732285989
+visit,T-learner,0.5,497.4993726474279
+visit,T-learner,0.51,501.3152709359606
+visit,T-learner,0.52,501.21482602118
+visit,T-learner,0.53,519.3328371539149
+visit,T-learner,0.54,525.632133450395
+visit,T-learner,0.55,527.7188039102932
+visit,T-learner,0.56,535.4315165207569
+visit,T-learner,0.57,536.7354409317804
+visit,T-learner,0.58,548.2775510204082
+visit,T-learner,0.59,563.5328000000001
+visit,T-learner,0.6,564.7983193277312
+visit,T-learner,0.61,564.648
+visit,T-learner,0.62,560.8345177664975
+visit,T-learner,0.63,573.5135135135134
+visit,T-learner,0.64,579.924171779141
+visit,T-learner,0.65,588.9681620839364
+visit,T-learner,0.66,584.9732036993124
+visit,T-learner,0.67,595.6568213783403
+visit,T-learner,0.68,600.6896073903001
+visit,T-learner,0.69,611.558521560575
+visit,T-learner,0.7,618.7200720072007
+visit,T-learner,0.71,613.2174009298208
+visit,T-learner,0.72,613.7667466724852
+visit,T-learner,0.73,621.6270967741935
+visit,T-learner,0.74,625.0016977928692
+visit,T-learner,0.75,621.5024103961434
+visit,T-learner,0.76,631.4470588235295
+visit,T-learner,0.77,638.3762959951209
+visit,T-learner,0.78,645.5321836775616
+visit,T-learner,0.79,653.7080118694362
+visit,T-learner,0.8,661.5810230378759
+visit,T-learner,0.81,673.2618771726535
+visit,T-learner,0.82,684.3870967741934
+visit,T-learner,0.83,686.1286494631756
+visit,T-learner,0.84,682.706976744186
+visit,T-learner,0.85,695.4163295329165
+visit,T-learner,0.86,703.4648756580141
+visit,T-learner,0.87,716.9204015776265
+visit,T-learner,0.88,724.3361702127659
+visit,T-learner,0.89,732.9442691903259
+visit,T-learner,0.9,745.3592233009708
+visit,T-learner,0.91,756.7722126929673
+visit,T-learner,0.92,755.9755849440487
+visit,T-learner,0.93,761.7975790181572
+visit,T-learner,0.94,775.5992010652465
+visit,T-learner,0.95,782.0
+visit,T-learner,0.96,799.402149137089
+visit,T-learner,0.97,803.9941916747339
+visit,T-learner,0.98,814.1662404092074
+visit,T-learner,0.99,815.1316455696203
+visit,T-learner,1.0,823.540675844806
+visit,X-learner,0.0,0.0
+visit,X-learner,0.01,19.2
+visit,X-learner,0.02,40.4776119402985
+visit,X-learner,0.03,53.70157068062827
+visit,X-learner,0.04,62.46478873239437
+visit,X-learner,0.05,66.41860465116278
+visit,X-learner,0.06,84.29064039408867
+visit,X-learner,0.07,99.48927038626609
+visit,X-learner,0.08,110.93854748603351
+visit,X-learner,0.09,129.9223140495868
+visit,X-learner,0.1,141.4739970282318
+visit,X-learner,0.11,156.8235294117647
+visit,X-learner,0.12,160.09302325581396
+visit,X-learner,0.13,169.03669724770643
+visit,X-learner,0.14,169.95555555555555
+visit,X-learner,0.15,184.05034550839093
+visit,X-learner,0.16,192.57688723205965
+visit,X-learner,0.17,202.9450841452613
+visit,X-learner,0.18,214.02179379715005
+visit,X-learner,0.19,223.50559999999996
+visit,X-learner,0.2,238.30523917995447
+visit,X-learner,0.21,247.68980477223425
+visit,X-learner,0.22,257.9065743944637
+visit,X-learner,0.23,272.9043824701195
+visit,X-learner,0.24,277.1677255400254
+visit,X-learner,0.25,292.302752293578
+visit,X-learner,0.26,301.13475177304963
+visit,X-learner,0.27,308.8493150684931
+visit,X-learner,0.28,310.8898678414097
+visit,X-learner,0.29,314.9359658484525
+visit,X-learner,0.3,332.279792746114
+visit,X-learner,0.31,340.50524737631184
+visit,X-learner,0.32,351.9139523578026
+visit,X-learner,0.33,355.60377358490564
+visit,X-learner,0.34,353.3045871559633
+visit,X-learner,0.35,378.56227758007117
+visit,X-learner,0.36,393.0
+visit,X-learner,0.37,397.1663157894737
+visit,X-learner,0.38,401.169741697417
+visit,X-learner,0.39,399.0
+visit,X-learner,0.4,413.308082780164
+visit,X-learner,0.41,418.4528875379939
+visit,X-learner,0.42,430.7630700778643
+visit,X-learner,0.43,439.4434782608696
+visit,X-learner,0.44,437.6235294117647
+visit,X-learner,0.45,448.63865546218494
+visit,X-learner,0.46,450.24640657084194
+visit,X-learner,0.47,475.5638795986622
+visit,X-learner,0.48,483.7952755905512
+visit,X-learner,0.49,487.3872832369942
+visit,X-learner,0.5,498.88161209068005
+visit,X-learner,0.51,517.1781076066791
+visit,X-learner,0.52,511.02514389578914
+visit,X-learner,0.53,513.3726652831307
+visit,X-learner,0.54,521.2837209302326
+visit,X-learner,0.55,528.3150684931506
+visit,X-learner,0.56,529.6510067114093
+visit,X-learner,0.57,525.2555066079295
+visit,X-learner,0.58,527.6643205197619
+visit,X-learner,0.59,534.0255591054313
+visit,X-learner,0.6,538.5934409161895
+visit,X-learner,0.61,547.7048424289007
+visit,X-learner,0.62,547.8467374810318
+visit,X-learner,0.63,555.5414488424198
+visit,X-learner,0.64,561.8535031847134
+visit,X-learner,0.65,563.9318564892848
+visit,X-learner,0.66,567.2162162162161
+visit,X-learner,0.67,566.0989498249708
+visit,X-learner,0.68,565.7966881324747
+visit,X-learner,0.69,573.701019252548
+visit,X-learner,0.7,578.8069705093835
+visit,X-learner,0.71,577.0
+visit,X-learner,0.72,581.8958921973485
+visit,X-learner,0.73,580.8977491961415
+visit,X-learner,0.74,594.2114164904863
+visit,X-learner,0.75,607.2541806020066
+visit,X-learner,0.76,610.0210135970334
+visit,X-learner,0.77,629.6659877800408
+visit,X-learner,0.78,639.7082997582594
+visit,X-learner,0.79,640.2438781604618
+visit,X-learner,0.8,648.7187745483111
+visit,X-learner,0.81,654.6689895470383
+visit,X-learner,0.82,664.4660045836515
+visit,X-learner,0.83,665.5927738050432
+visit,X-learner,0.84,682.1155778894474
+visit,X-learner,0.85,694.5262189512421
+visit,X-learner,0.86,696.0513287222425
+visit,X-learner,0.87,713.3054755043229
+visit,X-learner,0.88,712.5696991276482
+visit,X-learner,0.89,716.3318093898363
+visit,X-learner,0.9,739.63421418637
+visit,X-learner,0.91,747.2179443107598
+visit,X-learner,0.92,749.8952639619758
+visit,X-learner,0.93,747.2088650100739
+visit,X-learner,0.94,752.6977556109725
+visit,X-learner,0.95,768.3988153998025
+visit,X-learner,0.96,790.8955515724297
+visit,X-learner,0.97,790.7755892799485
+visit,X-learner,0.98,789.2538719463516
+visit,X-learner,0.99,806.9411950679735
+visit,X-learner,1.0,823.540675844806
+visit,DR-learner,0.0,0.0
+visit,DR-learner,0.01,19.208955223880597
+visit,DR-learner,0.02,33.0
+visit,DR-learner,0.03,47.638743455497384
+visit,DR-learner,0.04,65.93822393822393
+visit,DR-learner,0.05,63.846153846153854
+visit,DR-learner,0.06,82.64751958224544
+visit,DR-learner,0.07,89.0
+visit,DR-learner,0.08,98.48837209302326
+visit,DR-learner,0.09,109.0
+visit,DR-learner,0.1,117.74766355140187
+visit,DR-learner,0.11,126.3659574468085
+visit,DR-learner,0.12,142.0739299610895
+visit,DR-learner,0.13,160.06205250596656
+visit,DR-learner,0.14,183.64816870144284
+visit,DR-learner,0.15,193.31950207468878
+visit,DR-learner,0.16,205.68035190615836
+visit,DR-learner,0.17,223.4888888888889
+visit,DR-learner,0.18,241.09859154929578
+visit,DR-learner,0.19,236.14285714285717
+visit,DR-learner,0.2,250.87173396674586
+visit,DR-learner,0.21,264.4627539503386
+visit,DR-learner,0.22,262.5606936416185
+visit,DR-learner,0.23,265.0371644872677
+visit,DR-learner,0.24,272.26771653543307
+visit,DR-learner,0.25,276.42902208201895
+visit,DR-learner,0.26,274.481436396835
+visit,DR-learner,0.27,275.1184668989547
+visit,DR-learner,0.28,289.16825574873803
+visit,DR-learner,0.29,296.38846572361257
+visit,DR-learner,0.3,304.61331220285257
+visit,DR-learner,0.31,313.53846153846155
+visit,DR-learner,0.32,325.3809523809524
+visit,DR-learner,0.33,333.9221902017291
+visit,DR-learner,0.34,342.2878435025617
+visit,DR-learner,0.35,344.3642921550947
+visit,DR-learner,0.36,357.54833040421795
+visit,DR-learner,0.37,361.77145284621923
+visit,DR-learner,0.38,369.092219020173
+visit,DR-learner,0.39,374.09386281588445
+visit,DR-learner,0.4,380.17462803445574
+visit,DR-learner,0.41,395.7037887485649
+visit,DR-learner,0.42,410.43497757847535
+visit,DR-learner,0.43,421.24561403508767
+visit,DR-learner,0.44,441.39569892473116
+visit,DR-learner,0.45,450.7169811320754
+visit,DR-learner,0.46,461.1313269493844
+visit,DR-learner,0.47,470.6121902210315
+visit,DR-learner,0.48,471.137726523888
+visit,DR-learner,0.49,479.8870238863783
+visit,DR-learner,0.5,486.96866096866086
+visit,DR-learner,0.51,482.49504950495043
+visit,DR-learner,0.52,482.07640994542146
+visit,DR-learner,0.53,485.03212373587155
+visit,DR-learner,0.54,497.7176196032673
+visit,DR-learner,0.55,499.40217702663995
+visit,DR-learner,0.56,505.8910779622853
+visit,DR-learner,0.57,503.16915422885575
+visit,DR-learner,0.58,510.15154807170006
+visit,DR-learner,0.59,520.6497054097483
+visit,DR-learner,0.6,518.759493670886
+visit,DR-learner,0.61,520.2286158631415
+visit,DR-learner,0.62,530.4759112923783
+visit,DR-learner,0.63,533.4045763138043
+visit,DR-learner,0.64,536.64326328801
+visit,DR-learner,0.65,544.1127856101117
+visit,DR-learner,0.66,550.6500119531437
+visit,DR-learner,0.67,563.1455830388693
+visit,DR-learner,0.68,576.2466929682062
+visit,DR-learner,0.69,583.7117944011013
+visit,DR-learner,0.7,587.6369785794815
+visit,DR-learner,0.71,587.1899800487697
+visit,DR-learner,0.72,600.2836801752463
+visit,DR-learner,0.73,617.1514563106796
+visit,DR-learner,0.74,618.3168190516692
+visit,DR-learner,0.75,631.386258902388
+visit,DR-learner,0.76,623.3418768085986
+visit,DR-learner,0.77,632.5291479820629
+visit,DR-learner,0.78,640.3951337220994
+visit,DR-learner,0.79,652.1143764892771
+visit,DR-learner,0.8,656.1176470588235
+visit,DR-learner,0.81,669.9255813953489
+visit,DR-learner,0.82,676.4959816303099
+visit,DR-learner,0.83,691.0456007568591
+visit,DR-learner,0.84,692.9374766005242
+visit,DR-learner,0.85,712.7272727272727
+visit,DR-learner,0.86,722.8919708029198
+visit,DR-learner,0.87,725.2309635510644
+visit,DR-learner,0.88,722.6674389591874
+visit,DR-learner,0.89,736.4928709734202
+visit,DR-learner,0.9,757.6018808777428
+visit,DR-learner,0.91,762.0805369127515
+visit,DR-learner,0.92,777.4067507671327
+visit,DR-learner,0.93,787.9214827295702
+visit,DR-learner,0.94,800.6252084028008
+visit,DR-learner,0.95,797.612648221344
+visit,DR-learner,0.96,794.8921297050676
+visit,DR-learner,0.97,796.0
+visit,DR-learner,0.98,803.6072680905324
+visit,DR-learner,0.99,805.5461441213654
+visit,DR-learner,1.0,823.540675844806
+visit,Uplift forest,0.0,0.0
+visit,Uplift forest,0.01,21.086956521739133
+visit,Uplift forest,0.02,35.27906976744186
+visit,Uplift forest,0.03,46.090909090909086
+visit,Uplift forest,0.04,51.05054151624548
+visit,Uplift forest,0.05,52.46991404011462
+visit,Uplift forest,0.06,65.47058823529412
+visit,Uplift forest,0.07,75.54947368421053
+visit,Uplift forest,0.08,85.99248120300751
+visit,Uplift forest,0.09,100.9090909090909
+visit,Uplift forest,0.1,118.59036144578315
+visit,Uplift forest,0.11,116.10989010989013
+visit,Uplift forest,0.12,125.86415094339623
+visit,Uplift forest,0.13,145.3967517401392
+visit,Uplift forest,0.14,160.3404255319149
+visit,Uplift forest,0.15,174.5806451612903
+visit,Uplift forest,0.16,185.67521367521368
+visit,Uplift forest,0.17,206.56759176365262
+visit,Uplift forest,0.18,217.11525423728813
+visit,Uplift forest,0.19,217.09756097560975
+visit,Uplift forest,0.2,226.83115886415965
+visit,Uplift forest,0.21,235.35242290748897
+visit,Uplift forest,0.22,246.8149190710767
+visit,Uplift forest,0.23,259.79088471849866
+visit,Uplift forest,0.24,265.2424046541694
+visit,Uplift forest,0.25,274.98136645962734
+visit,Uplift forest,0.26,284.7784431137725
+visit,Uplift forest,0.27,292.64248704663214
+visit,Uplift forest,0.28,297.5886287625418
+visit,Uplift forest,0.29,300.8859601936525
+visit,Uplift forest,0.3,312.83507306889356
+visit,Uplift forest,0.31,328.2800608828006
+visit,Uplift forest,0.32,340.3195266272189
+visit,Uplift forest,0.33,361.8154506437768
+visit,Uplift forest,0.34,375.25761772853184
+visit,Uplift forest,0.35,377.29689608636977
+visit,Uplift forest,0.36,389.36160909488416
+visit,Uplift forest,0.37,397.0038184132372
+visit,Uplift forest,0.38,406.12344656172326
+visit,Uplift forest,0.39,414.2727272727273
+visit,Uplift forest,0.4,424.778649921507
+visit,Uplift forest,0.41,442.05021080873894
+visit,Uplift forest,0.42,446.85970149253734
+visit,Uplift forest,0.43,457.3874726875455
+visit,Uplift forest,0.44,457.81092586023414
+visit,Uplift forest,0.45,465.1440443213296
+visit,Uplift forest,0.46,470.130081300813
+visit,Uplift forest,0.47,484.5282392026578
+visit,Uplift forest,0.48,492.5270006506181
+visit,Uplift forest,0.49,503.16778523489927
+visit,Uplift forest,0.5,514.3483992467044
+visit,Uplift forest,0.51,516.5690556751769
+visit,Uplift forest,0.52,522.8516284680338
+visit,Uplift forest,0.53,531.4370939161253
+visit,Uplift forest,0.54,539.1855610321833
+visit,Uplift forest,0.55,536.4325554923165
+visit,Uplift forest,0.56,541.8555431131019
+visit,Uplift forest,0.57,543.5237964236588
+visit,Uplift forest,0.58,538.8358531317494
+visit,Uplift forest,0.59,554.3627163781624
+visit,Uplift forest,0.6,560.0057682223388
+visit,Uplift forest,0.61,568.2714617169373
+visit,Uplift forest,0.62,578.825855513308
+visit,Uplift forest,0.63,583.4055944055945
+visit,Uplift forest,0.64,585.1576354679802
+visit,Uplift forest,0.65,586.9710004833253
+visit,Uplift forest,0.66,596.1769468921173
+visit,Uplift forest,0.67,610.3009139910945
+visit,Uplift forest,0.68,606.777521347796
+visit,Uplift forest,0.69,619.1644706951387
+visit,Uplift forest,0.7,625.7206803939123
+visit,Uplift forest,0.71,638.2732673267327
+visit,Uplift forest,0.72,649.0901994796184
+visit,Uplift forest,0.73,648.2651222651223
+visit,Uplift forest,0.74,658.5438967632749
+visit,Uplift forest,0.75,663.9278996865203
+visit,Uplift forest,0.76,669.1304168386299
+visit,Uplift forest,0.77,677.1059063136457
+visit,Uplift forest,0.78,684.0054205982734
+visit,Uplift forest,0.79,691.090909090909
+visit,Uplift forest,0.8,702.9069585613761
+visit,Uplift forest,0.81,699.2759884281581
+visit,Uplift forest,0.82,707.9341579448145
+visit,Uplift forest,0.83,710.6788266265513
+visit,Uplift forest,0.84,711.8719285182428
+visit,Uplift forest,0.85,718.8878246454228
+visit,Uplift forest,0.86,736.74512661687
+visit,Uplift forest,0.87,730.8466798632355
+visit,Uplift forest,0.88,749.2787060078208
+visit,Uplift forest,0.89,751.1086880056278
+visit,Uplift forest,0.9,753.1043478260872
+visit,Uplift forest,0.91,770.638664141849
+visit,Uplift forest,0.92,773.5390107088222
+visit,Uplift forest,0.93,781.2441977800202
+visit,Uplift forest,0.94,789.4133688061193
+visit,Uplift forest,0.95,793.4765817584223
+visit,Uplift forest,0.96,796.5046424499103
+visit,Uplift forest,0.97,801.0087124878994
+visit,Uplift forest,0.98,790.8715083798884
+visit,Uplift forest,0.99,802.8532153578763
+visit,Uplift forest,1.0,823.540675844806

@@ -11,7 +11,9 @@ from pathlib import Path
 from typing import Literal
 
 import lightgbm as lgb
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
 
 from uplift.features import build_s_learner_serving_pair
@@ -95,6 +97,22 @@ app = FastAPI(
     ),
     lifespan=lifespan,
 )
+
+
+@app.exception_handler(RequestValidationError)
+async def request_validation_exception_handler(
+    _request: Request, exc: RequestValidationError
+) -> JSONResponse:
+    """Return 422 validation errors without ``input`` or ``ctx`` so NaN/Inf remain JSON-safe."""
+    details = [
+        {
+            "loc": list(err.get("loc", ())),
+            "msg": err.get("msg", ""),
+            "type": err.get("type", ""),
+        }
+        for err in exc.errors()
+    ]
+    return JSONResponse(status_code=422, content={"detail": details})
 
 
 def _get_models() -> dict[str, LoadedModel]:

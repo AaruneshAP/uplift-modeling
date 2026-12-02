@@ -17,5 +17,6 @@ scipy==1.17.1
 setuptools==84.2.1
 shap==0.51.0
 statsmodels==0.15.0
+streamlit==1.68.0
 uvicorn==0.55.0
 wheel==0.48.0
