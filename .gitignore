@@ -1,4 +1,5 @@
 .venv/
+.venv-drift/
 data/
 LEARNING_NOTES.md
 __pycache__/

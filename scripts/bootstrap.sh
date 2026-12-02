@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Bootstrap the Python 3.11 environment, verify lint/tests, and run Phase 1.
+# Bootstrap the Python 3.11 environment, verify lint/tests, and run the data-validation stage.
 #
 # Configuration environment variables:
 #   VENV_DIR      Virtual environment path (default: .venv)
@@ -7,7 +7,7 @@
 #   HF_HOME       Optional HuggingFace cache directory
 #
 # Example override for a separate drive:
-#   VENV_DIR="E:/venvs/uplift" PIP_CACHE_DIR="E:/cache/pip" HF_HOME="E:/cache/huggingface" bash scripts/bootstrap.sh
+#   VENV_DIR=/path/to/venvs/uplift PIP_CACHE_DIR=/path/to/cache/pip HF_HOME=/path/to/cache/huggingface bash scripts/bootstrap.sh
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"

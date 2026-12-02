@@ -4,7 +4,7 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 
-VENV_DIR="${VENV_DIR:-E:/venvs/uplift}"
+VENV_DIR="${VENV_DIR:-.venv}"
 if [[ -f "$VENV_DIR/Scripts/python.exe" ]]; then
   PYTHON_BIN="$VENV_DIR/Scripts/python.exe"
 elif [[ -f "$VENV_DIR/bin/python" ]]; then

@@ -4,15 +4,15 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 
-MAIN_VENV="${MAIN_VENV:-E:/venvs/uplift}"
-DRIFT_VENV="${DRIFT_VENV:-E:/venvs/uplift-drift}"
+MAIN_VENV="${MAIN_VENV:-.venv}"
+DRIFT_VENV="${DRIFT_VENV:-.venv-drift}"
 
 if [[ -f "$MAIN_VENV/Scripts/python.exe" ]]; then
   MAIN_PY="$MAIN_VENV/Scripts/python.exe"
 elif [[ -f "$MAIN_VENV/bin/python" ]]; then
   MAIN_PY="$MAIN_VENV/bin/python"
 else
-  echo "ERROR: Main venv Python not found at $MAIN_VENV" >&2
+  echo "ERROR: Main venv Python not found at $MAIN_VENV. Set MAIN_VENV / DRIFT_VENV to override." >&2
   exit 1
 fi
 
@@ -21,7 +21,7 @@ if [[ -f "$DRIFT_VENV/Scripts/python.exe" ]]; then
 elif [[ -f "$DRIFT_VENV/bin/python" ]]; then
   DRIFT_PY="$DRIFT_VENV/bin/python"
 else
-  echo "ERROR: Drift venv Python not found at $DRIFT_VENV" >&2
+  echo "ERROR: Drift venv Python not found at $DRIFT_VENV. Set MAIN_VENV / DRIFT_VENV to override." >&2
   exit 1
 fi
 
