@@ -1,9 +1,13 @@
 causalml==0.18.0
 econml==0.17.1
+fastapi==0.165.0
+httpx==0.29.0
 lightgbm==4.7.0
 matplotlib==3.11.2
+mlflow==3.18.0
 numpy==2.4.6
 pandas==3.1.2
+pydantic==2.14.4
 pytest==9.2.0
 pyyaml==6.0.4
 ruff==0.17.6
@@ -13,4 +17,5 @@ scipy==1.17.1
 setuptools==84.2.1
 shap==0.51.0
 statsmodels==0.15.0
+uvicorn==0.55.0
 wheel==0.48.0

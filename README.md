@@ -33,3 +33,10 @@ VENV_DIR="E:/venvs/uplift" PIP_CACHE_DIR="E:/cache/pip" HF_HOME="E:/cache/huggin
 ```
 
 This creates the Python 3.11 virtual environment, installs pinned dependencies and the package in editable mode, downloads the raw dataset (gitignored under `data/raw/`), runs `ruff` lint/format checks and `pytest`, and executes `scripts/run_phase1.py` to generate `reports/phase1/summary.md`, `reports/phase1/smd_balance.png`, and `reports/phase1/outcome_rates.png`.
+
+## Phase 6: Registry, Scoring API, Docker & Drift Monitoring
+
+- **Model Registry (`scripts/train_and_register.py`)**: Logs S-learner runs (Phase 2 split, seed `42`) to a local SQLite MLflow store (`mlflow.db` + `mlartifacts/`), registers `uplift-s-learner-conversion` and `uplift-s-learner-visit` with alias `champion`, and exports LightGBM booster text files (`models/<target>/model.txt`) alongside `feature_columns.json` and `metadata.json`.
+- **Scoring API (`src/uplift/api.py`, `Dockerfile`)**: Serves `/health`, `/model-info`, and `/score` inside `uplift-api:0.1.0` (`python:3.11-slim`, non-root user, `requirements-serve.txt` only). **Note:** This service is a local MLOps demonstration with no authentication and does not log customer payloads; offline Phase 2–5 evaluations showed conversion AUUC is not distinguishable from random targeting.
+- **Drift Monitoring (`scripts/run_drift.sh`)**: Prepares reference/test/shifted inputs in the main environment (`pandas 3.x`) and runs Evidently in an isolated drift environment (`requirements-drift.txt`, `pandas 2.x`), outputting HTML reports under `reports/phase6/` (gitignored) and `reports/phase6/drift_summary.md`.
+
